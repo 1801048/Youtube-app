@@ -32,7 +32,7 @@ const Head = () => {
           placeholder="Search..."
         />
 
-        <button className="border border-gray-400 px-5 py-2 rounded-r-full bg-blue-200">
+        <button className="border border-gray-400 px-5 py-2 rounded-r-full bg-gray-200">
           🔍
         </button>
       </div>

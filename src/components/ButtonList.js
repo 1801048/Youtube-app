@@ -2,7 +2,7 @@ import React from "react";
 import Button from "./Button";
 
 const ButtonList = () => {
-  const list = ["All", "Gaming", "Songs", "Live", "Soccer", "Cricket", "News", "Comedy", "Kapil-Sharma"];
+  const list = ["All", "Gaming", "Songs", "Live", "Soccer", "Cricket", "News", "Comedy", "Kapil"];
 
   return (
     <div className="flex">
